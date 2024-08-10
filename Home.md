@@ -4,7 +4,7 @@ The general concept of the Things Library is that every library item has a serie
 
 A shared vocabulary makes it easier for data to be exchanged between systems to get the maximum benefit for their efforts. It is in this spirit that the founders, together with the larger community have come together - to provide collection of Things Library schemas.
 
-[More Details](Library-Schema)
+[More Details](Things-Library-Schema)
 
 # Service Canvas
 
