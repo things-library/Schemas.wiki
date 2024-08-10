@@ -1,5 +1,3 @@
-# Things Library Schema
-
 ## Overview
 
 The general concept of the Things Library is that every library item has a series of key-value attributes that describe the item.
